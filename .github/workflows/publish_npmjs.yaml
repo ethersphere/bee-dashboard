@@ -37,4 +37,7 @@ jobs:
 
       - run: pnpm install --frozen-lockfile
 
-      - run: pnpm pack --pack-destination ./pkg && npm install -g npm@latest && npm stage publish ./pkg/*.tgz --provenance --access public
+      - run: NODE_ENV=production pnpm run prepare
+      - run: pnpm pack --pack-destination ./pkg
+      - run: npm install -g npm@11.21.3
+      - run: npm stage publish ./pkg/*.tgz --provenance --access public
