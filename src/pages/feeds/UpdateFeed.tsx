@@ -2,7 +2,7 @@ import { Box, Grid, Typography } from '@mui/material'
 import { useSnackbar } from 'notistack'
 import { ReactElement, useContext, useEffect, useState } from 'react'
 import { useNavigate, useParams } from 'react-router'
-import Bookmark from 'remixicon-react/BookmarkLineIcon'
+import Bookmark from 'remixicon-react/BookMarkLineIcon'
 import X from 'remixicon-react/CloseLineIcon'
 
 import ExpandableListItemActions from '../../components/ExpandableListItemActions'
