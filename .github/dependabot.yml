@@ -11,3 +11,15 @@ updates:
       interval: 'weekly'
     # Always increase the version in package.json as well (for patch versions by default only pnpm-lock.yaml is updated)
     versioning-strategy: increase
+
+  # Keep SHA-pinned GitHub Actions up to date (minor/patch grouped, majors as separate PRs)
+  # Cooldown delays new releases 14 days to avoid freshly published malicious versions
+  - package-ecosystem: 'github-actions'
+    directory: '/'
+    schedule:
+      interval: 'weekly'
+    groups:
+      actions-minor-patch:
+        update-types: ['minor', 'patch']
+    cooldown:
+      default-days: 14
