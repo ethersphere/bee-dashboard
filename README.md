@@ -4,7 +4,7 @@
 [![standard-readme compliant](https://img.shields.io/badge/standard--readme-OK-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![js-standard-style](https://img.shields.io/badge/code%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/feross/standard)
 [![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fethersphere%2Fbee-dashboard.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fethersphere%2Fbee-dashboard?ref=badge_shield)
-![](https://img.shields.io/badge/pnpm-%3E%3D10.0.0-orange.svg?style=flat-square)
+![](https://img.shields.io/badge/pnpm-%3E%3D11.0.0-orange.svg?style=flat-square)
 ![](https://img.shields.io/badge/Node.js-%3E%3D24.0.0-orange.svg?style=flat-square)
 
 > An app which helps users to setup their Bee node and do actions like cash out cheques, upload and download files or
@@ -33,7 +33,7 @@ Stay up to date by joining the [official Discord](https://discord.gg/GU22h2utj6)
 
 ## Install
 
-Install globally with pnpm. We require Node.js's version of at least 24.x and pnpm v10.x, npm v11.x.
+Install globally with pnpm. We require Node.js's version of at least 24.x and pnpm v11.x, npm v11.x.
 
 ```sh
 pnpm add -g @ethersphere/bee-dashboard
@@ -92,8 +92,6 @@ git clone git@github.com:ethersphere/bee-dashboard.git
 cd  bee-dashboard
 
 pnpm install
-
-pnpm run init:husky
 
 pnpm start
 ```
