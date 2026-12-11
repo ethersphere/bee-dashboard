@@ -13,7 +13,7 @@ jobs:
     # Only run releases in the upstream repo, not in forks (fork lacks the GHA_PAT_BASIC secret)
     if: github.repository == 'ethersphere/bee-dashboard'
     steps:
-      - uses: GoogleCloudPlatform/release-please-action@v3
+      - uses: GoogleCloudPlatform/release-please-action@db8f2c60ee802b3748b512940dde88eabd7b7e01 # v3.7.13
         id: release
         with:
           token: ${{ secrets.GHA_PAT_BASIC }}
