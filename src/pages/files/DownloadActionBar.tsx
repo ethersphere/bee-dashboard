@@ -1,6 +1,6 @@
 import { Box, Grid } from '@mui/material'
 import { ReactElement } from 'react'
-import Bookmark from 'remixicon-react/BookmarkLineIcon'
+import Bookmark from 'remixicon-react/BookMarkLineIcon'
 import X from 'remixicon-react/CloseLineIcon'
 import Download from 'remixicon-react/DownloadLineIcon'
 import Link from 'remixicon-react/LinkIcon'

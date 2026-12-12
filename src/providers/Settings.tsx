@@ -80,6 +80,7 @@ export function Provider({ children, ...propsSettings }: Props): ReactElement {
   const [rpcProvider, setRpcProvider] = useState(newGnosisProvider(propsProviderUrl))
   const [ensResolver, setEnsResolverState] = useState<string | null>(initialValues.ensResolver)
   const rpcProviderUrlRef = useRef(rpcProviderUrl)
+  const initialProviderUrlRef = useRef(propsProviderUrl)
 
   useEffect(() => {
     rpcProviderUrlRef.current = rpcProviderUrl
@@ -122,11 +123,15 @@ export function Provider({ children, ...propsSettings }: Props): ReactElement {
     setRpcProvider(newGnosisProvider(daemonRpcUrl))
   }, [isDesktop, config])
 
+  // On mount, fall back to the default RPC if the initial one is unreachable, unless the
+  // user has switched to another URL in the meantime.
   useEffect(() => {
-    newGnosisProviderForValidation(propsProviderUrl)
+    const initialProviderUrl = initialProviderUrlRef.current
+
+    newGnosisProviderForValidation(initialProviderUrl)
       .getNetwork()
       .catch(() => {
-        if (propsProviderUrl !== DEFAULT_RPC_URL && rpcProviderUrlRef.current === propsProviderUrl) {
+        if (initialProviderUrl !== DEFAULT_RPC_URL && rpcProviderUrlRef.current === initialProviderUrl) {
           setRpcProviderUrl(DEFAULT_RPC_URL)
           setRpcProvider(newGnosisProvider(DEFAULT_RPC_URL))
         }
