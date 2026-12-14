@@ -1,6 +1,7 @@
-* @Cafe137 @ferencsarai @darkobas2 @crtahlin
+# Default owners
+*             @ferencsarai @bosi95
 
-# Workflows, release configuration and packaging
-/.github/   @ethersphere/release-reviewers
-/CODEOWNERS @ethersphere/release-reviewers
-/Dockerfile @ethersphere/release-reviewers
+# CI, release and build files: release reviewers or this repo's owners
+/.github/     @ethersphere/release-reviewers @ferencsarai @bosi95
+/CODEOWNERS   @ethersphere/release-reviewers @ferencsarai @bosi95
+Dockerfile*   @ethersphere/release-reviewers @ferencsarai @bosi95
