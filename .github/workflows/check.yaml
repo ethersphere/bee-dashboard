@@ -70,7 +70,7 @@ jobs:
         run: pnpm run build:component
 
       - name: Create preview
-        uses: ethersphere/swarm-actions/pr-preview@c84af222708f3ffc6eab9ca8da169846145e9545 # v1.0.0
+        uses: ethersphere/swarm-actions/pr-preview@3b70cb9979d0c00ad958a9db44e408f26a60e3ce # v2.0.3
         continue-on-error: true
         with:
           bee-url: https://unlimited.gateway.ethswarm.org
