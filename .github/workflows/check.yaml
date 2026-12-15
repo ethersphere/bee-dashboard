@@ -79,7 +79,7 @@ jobs:
           headers: '${{ secrets.GATEWAY_AUTHORIZATION_HEADER }}'
 
       - name: Upload to testnet
-        uses: ethersphere/swarm-actions/upload-dir@c84af222708f3ffc6eab9ca8da169846145e9545 # v1.0.0
+        uses: ethersphere/swarm-actions/upload-dir@3b70cb9979d0c00ad958a9db44e408f26a60e3ce # v2.0.3
         continue-on-error: true
         with:
           index-document: index.html
