@@ -93,7 +93,7 @@ export function Share(): ReactElement {
       if (!isMountedRef.current) return
 
       if (remoteMetadata) {
-        const formattedMetadata = remoteMetadata.data.toJSON() as Metadata
+        const formattedMetadata = remoteMetadata.data.parsePayloadAsJson() as Metadata
 
         if (formattedMetadata.isVideo || formattedMetadata.isAudio || formattedMetadata.isImage) {
           if (!isMountedRef.current) return
