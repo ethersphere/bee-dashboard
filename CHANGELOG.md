@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.38.0](https://github.com/ethersphere/bee-dashboard/compare/v0.37.1...v0.38.0) (2026-12-16)
+
+
+### Features
+
+* update to bee-js v14.0.0 and Bee v2.8.4 ([#771](https://github.com/ethersphere/bee-dashboard/issues/771)) ([c90b7ee](https://github.com/ethersphere/bee-dashboard/commit/c90b7eef3086547495c1a30442bca167cb806966))
+
+
+### Bug Fixes
+
+* **lint:** import errors and warnings ([108ee68](https://github.com/ethersphere/bee-dashboard/commit/108ee682e526dfa3835ddf37fcd55359fc8d092c))
+* use bookmark icon without case-colliding filename ([#773](https://github.com/ethersphere/bee-dashboard/issues/773)) ([7e9fbb7](https://github.com/ethersphere/bee-dashboard/commit/7e9fbb7004ce5a668e0bc395241c889303c78ba7))
+
 ## [0.37.1](https://github.com/ethersphere/bee-dashboard/compare/v0.37.0...v0.37.1) (2026-10-14)
 
 
