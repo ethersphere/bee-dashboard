@@ -61,7 +61,7 @@
     "@mui/icons-material": "^7.3.7",
     "@mui/material": "^7.3.7",
     "@solarpunkltd/file-manager-lib": "^1.2.1",
-    "axios": "^1.16.1",
+    "axios": "^1.20.0",
     "bignumber.js": "^9.3.1",
     "dotted-map": "^2.2.3",
     "ethers": "^6.16.0",
@@ -119,10 +119,10 @@
     "sass": "^1.97.3",
     "ts-node": "^10.9.2",
     "typescript": "5.9.3",
-    "vite": "^7.3.1",
+    "vite": "^7.3.8",
     "vite-plugin-dts": "^4.5.4",
     "vite-plugin-node-polyfills": "^0.25.0",
-    "vitest": "^4.1.10",
+    "vitest": "^4.1.11",
     "web-vitals": "5.1.0"
   },
   "keywords": [
